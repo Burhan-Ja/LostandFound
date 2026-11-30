@@ -8,9 +8,9 @@ A full-stack citywide lost-and-found registry built with **MongoDB Atlas**, **Ho
 
 ## Live Links
 
-- **Live Frontend:** `<add-your-vercel-or-cloudflare-pages-url>`
-- **Live Backend API:** `<add-your-cloudflare-worker-url>`
-- **GitHub Repository:** `https://github.com/Burhan-ud-deen/Lost-Found-`
+- **Live Frontend:** `https://lostandfound-4c1.pages.dev`
+- **Live Backend API:** `https://lost-found-citywide-api.lost-found-citywide-api.workers.dev`
+- **GitHub Repository:** `https://github.com/Burhan-Ja/LostandFound`
 
 ---
 

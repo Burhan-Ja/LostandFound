@@ -1,0 +1,159 @@
+﻿WEBSITE UI/UX PROJECT ASSIGNMENT
+Project Title
+Lost & Found — Citywide
+Project Idea
+Lost & Found — Citywide is a website designed to help people report, search for, and recover lost items anywhere within a city or country.
+The website will provide one central platform where users can report items they have lost or found. Users can upload an image and provide information such as the item name, category, description, location, date, and approximate time.
+The system will then help users discover possible matches. A secure verification process will be used before an item can be returned to a person claiming it.
+The main goal is to create a reliable and organized lost-and-found system for the public instead of depending on social media posts, messaging groups, local announcements, or physical notice boards.
+How the Complete Website Will Work
+1. User Registration
+Users will first create an account using basic information such as:
+    • Name
+    • Email or phone number
+    • Password
+    • City/area
+The user can then log in and access their personal dashboard.
+2. Homepage
+The homepage will provide two main options:
+“I Lost Something”
+“I Found Something”
+There will also be a search bar where users can search for an item by name, category, or location.
+The homepage can also display recently reported items and important information about how the platform works.
+3. Reporting a Lost Item
+If a user loses something, they select “I Lost Something.”
+They will complete a form containing:
+    • Item name
+    • Item category
+    • Photo, if available
+    • Description
+    • Color/brand
+    • Last known location
+    • Date and approximate time
+    • City and area
+    • Additional identifying details
+After submitting the form, the report will receive a unique Report ID.
+The item will then appear in the lost-item section and can be matched with found-item reports.
+4. Reporting a Found Item
+If someone finds an item, they select “I Found Something.”
+They will provide:
+    • Item photo
+    • Item category
+    • Description
+    • Location where it was found
+    • Date and time
+    • City/area
+    • General identifying information
+The finder should avoid publicly revealing highly specific details that could allow the wrong person to claim the item.
+The system will generate a unique Report ID for the found item.
+5. Search and Matching System
+Users can search for items using:
+    • Item name
+    • Category
+    • City
+    • Area
+    • Date
+    • Color
+    • Brand
+    • Keywords
+The website can show Possible Matches by comparing information from lost and found reports.
+For example:
+A user reports a black Samsung phone lost in Clifton on August 20.
+Another person reports finding a black Samsung phone in Clifton on August 20.
+The system can show the lost-item owner a possible match.
+6. Verification Process
+Verification is one of the most important parts of the website.
+The system should not simply give an item to anyone who says it belongs to them.
+When a possible match is found, the person claiming the item must answer verification questions.
+For example, the finder may have entered private information such as:
+    • A unique mark or scratch
+    • Phone case design
+    • Wallpaper or lock-screen description
+    • Contents inside a bag
+    • Keychain attached to the item
+    • Serial number or other proof of ownership
+These details should not be displayed publicly.
+The claimant must provide the correct information that matches the private details provided by the finder or administrator.
+7. Verification Status
+Each claim can have a status:
+Pending → Under Verification → Verified → Returned
+If the information does not match, the claim can be rejected.
+If there is uncertainty, the case can be sent for manual verification by an administrator.
+8. Safe Communication
+After a possible match is identified, users should communicate through the platform without immediately exposing personal information.
+The website can provide a secure messaging or contact-request system.
+Once both parties agree that the item belongs to the claimant, they can arrange a safe public meeting location or use an authorized collection point.
+9. Admin Verification
+The website will have an Admin Dashboard for managing reports and suspicious claims.
+Administrators can:
+    • Review reported items
+    • Review disputed claims
+    • Remove fake or inappropriate reports
+    • Verify difficult cases
+    • Suspend suspicious accounts
+    • Mark items as successfully returned
+    • Handle complaints
+For valuable items or cases where ownership cannot be confirmed automatically, an administrator can request additional proof such as a purchase receipt, serial number, or other legitimate evidence.
+10. Returning the Item
+Once ownership is successfully verified, the item can be returned.
+The website can provide a Return Confirmation where both the finder and owner confirm that the item has been returned.
+The report status will then change to:
+Returned Successfully
+The system can keep the report in the user's history while removing it from active search results.
+Complete User Flow
+Person Who Lost an Item
+Register/Login → Report Lost Item → Enter Details → Submit Report → System Searches for Matches → Possible Match Found → Verification → Claim Approved → Safe Meeting/Collection → Item Returned → Report Closed
+Person Who Found an Item
+Register/Login → Report Found Item → Enter Details → Submit Report → System Searches for Possible Owner → Possible Owner Found → Verification → Ownership Confirmed → Safe Handover → Item Returned → Report Closed
+Main Website Pages
+    1. Home Page
+    2. Login/Register
+    3. Search Items
+    4. Lost Items
+    5. Found Items
+    6. Report Lost Item
+    7. Report Found Item
+    8. Item Details
+    9.  Possible Matches
+    10.  Verification/Claim Page
+    11.  Messages/Contact Requests
+    12.  My Reports
+    13.  Notifications
+    14.  Map
+    15.  User Profile
+    16.  Admin Dashboard
+    17.  Help & Safety
+UI/UX Concept
+The website will have a clean, modern, and trustworthy interface. The most important actions will be immediately visible on the homepage.
+The design will use:
+    • Simple navigation
+    • Large item photographs
+    • Card-based item listings
+    • Clear icons
+    • Easy-to-read typography
+    • Location-based filters
+    • Interactive maps
+    • Clear verification status indicators
+    • Responsive mobile and desktop layouts
+A blue, white, and green color palette can be used to communicate trust, safety, and successful recovery.
+The design will also focus on accessibility so that users with different levels of technical experience can easily report and search for items.
+Target Users
+    • General public
+    • Students
+    • Employees
+    • Travelers
+    • Tourists
+    • Shop and business owners
+    • Public transport users
+    • Security staff
+    • Government or community administration
+Expected Outcome
+The final UI/UX prototype will provide a centralized digital platform where people across a city or country can report, search for, verify, and recover lost belongings.
+The project will demonstrate how thoughtful UI/UX design can solve a real-world problem while also considering important factors such as trust, privacy, security, accessibility, and ease of use.
+Conclusion
+Lost & Found — Citywide is a website UI/UX project that aims to create a reliable digital lost-and-found ecosystem for the public.
+The complete system will allow users to report lost and found items, search by location and category, receive possible matches, communicate safely, and complete a verification process before an item is returned.
+The verification system is particularly important because it prevents random users from falsely claiming items. By combining automated matching with private verification information and administrator support for difficult cases, the platform can provide a safer and more trustworthy experience.
+The project focuses not only on creating an attractive website but also on designing a complete user journey from losing an item to successfully getting it back.
+
+

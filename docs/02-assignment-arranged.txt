@@ -1,0 +1,79 @@
+﻿WEBSITE UI/UX PROJECT ASSIGNMENT
+Project Title: Lost & Found — Citywide
+1. Problem Statement
+People often lose personal belongings such as phones, bags, documents, wallets, and other valuable items. At present, people may depend on social media posts, messaging groups, local announcements, or physical notice boards to report and search for lost items. These methods are scattered and do not provide a reliable, organized, or secure way to connect people who lost items with people who found them.
+Another important problem is false ownership claims. Simply finding a possible match is not enough because the wrong person may try to claim an item. Therefore, there is a need for a centralized system that supports searching, matching, privacy, verification, safe communication, and confirmation when an item is returned.
+2. Proposed Solution
+The proposed solution is “Lost & Found — Citywide,” a website that provides one central platform for reporting, searching for, matching, verifying, and recovering lost items within a city or country.
+Users can register and report either a lost or found item by providing information such as item name, category, photo, description, color, brand, location, date, approximate time, and other identifying details. The system can compare lost and found reports and show possible matches.
+Before an item is returned, the claimant must pass a secure verification process using private details that are not displayed publicly. The platform can also provide secure communication, safe meeting or collection options, return confirmation, notifications, maps, and administrator support for difficult or suspicious cases.
+3. Target User
+The main target users of the website are:
+    • General public
+    • Students
+    • Employees
+    • Travelers and tourists
+    • Shop and business owners
+    • Public transport users
+    • Security staff
+    • Government or community administration
+The interface will be designed so that people with different levels of technical experience can easily report, search for, and manage lost-and-found items.
+4. Objective
+The main objectives of the project are:
+    • To create a centralized digital lost-and-found platform.
+    • To make reporting lost and found items simple and organized.
+    • To help users discover possible matches using item and location information.
+    • To reduce false ownership claims through private verification.
+    • To protect users' personal information through safe communication.
+    • To support administrators in handling suspicious, disputed, or difficult cases.
+    • To provide a clear user journey from reporting an item to successfully returning it.
+    • To create a clean, accessible, trustworthy, and responsive UI/UX experience.
+5. Scope
+The scope of the project includes the design of a complete website UI/UX prototype with the following features:
+
+    • User registration and login
+    • User dashboard and profile
+    • Reporting lost items
+    • Reporting found items
+    • Searching by item name, category, city, area, date, color, brand, and keywords
+    • Possible-match system
+    • Item details and report IDs
+    • Private ownership verification
+    • Claim status: Pending → Under Verification → Verified → Returned
+    • Secure messaging or contact requests
+    • Notifications
+    • Map and location-based features
+    • My Reports/history
+    • Admin dashboard
+    • Dispute and complaint handling
+    • Fake or inappropriate report removal
+    • Suspicious account management
+    • Return confirmation
+    • Help and safety information
+    • Responsive mobile and desktop layouts
+    • Accessibility-focused design
+The final prototype is intended to demonstrate the complete user journey and UI/UX solution rather than only an attractive visual interface.
+6. Existing Solutions
+People currently use several informal methods to find lost belongings, including:
+    • Social media posts
+    • Messaging groups
+    • Local announcements
+    • Physical notice boards
+    • Informal communication with nearby people or organizations
+These methods can help spread information, but they are often scattered and do not provide a single organized process for reporting, searching, matching, verifying ownership, communicating safely, and confirming the return of an item.
+The proposed project improves this experience by bringing these activities together in one centralized website.
+7. Your Idea Novelty
+The main novelty of “Lost & Found — Citywide” is that it combines item reporting, location-based searching, possible matching, private ownership verification, safe communication, and administrator support into one organized platform.
+Important unique aspects include:
+    • A centralized citywide or countrywide lost-and-found system instead of scattered posts.
+    • Possible matches between lost and found reports.
+    • Private verification details that are hidden from the public and used to confirm real ownership.
+    • A clear claim status from Pending to Returned.
+    • Secure communication before personal contact information is exposed.
+    • Safe meeting locations or authorized collection points for handover.
+    • Administrator verification for valuable, disputed, or difficult cases.
+    • Return confirmation by both the finder and owner.
+    • A complete UI/UX journey covering the process from losing an item to getting it back.
+This combination focuses not only on finding a possible match, but also on trust, privacy, security, accessibility, and successful recovery.
+
+Project: Lost & Found — Citywide

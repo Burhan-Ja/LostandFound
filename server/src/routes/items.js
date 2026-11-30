@@ -149,6 +149,9 @@ items.post('/', requireAuth, async (c) => {
     { _id: new ObjectId(user.id) },
     { projection: { name: 1 } }
   );
+  if (!owner) {
+    return c.json({ error: 'Account no longer exists. Please log in again.' }, 401);
+  }
 
   const now = new Date().toISOString();
   const doc = {
@@ -186,7 +189,7 @@ items.put('/:id', requireAuth, async (c) => {
     return c.json({ error: 'Item report not found.' }, 404);
   }
 
-  if (existing.ownerId.toString() !== user.id) {
+  if (existing.ownerId?.toString() !== user.id) {
     return c.json({ error: 'Forbidden: you can only edit your own reports.' }, 403);
   }
 
@@ -213,7 +216,7 @@ items.delete('/:id', requireAuth, async (c) => {
     return c.json({ error: 'Item report not found.' }, 404);
   }
 
-  if (existing.ownerId.toString() !== user.id) {
+  if (existing.ownerId?.toString() !== user.id) {
     return c.json({ error: 'Forbidden: you can only delete your own reports.' }, 403);
   }
 

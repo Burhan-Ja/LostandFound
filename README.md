@@ -89,7 +89,6 @@ On any item detail page, logged-in users can click **Find Possible Matches**:
 │       ├── context/AuthContext.jsx
 │       ├── components/          # Navbar, ItemCard, ProtectedRoute
 │       └── pages/               # Browse, Auth, Report, ItemDetail, MyReports, Profile
-├── site/                        # Earlier static HCI prototype (kept for reference)
 └── docs/                        # Design specs, UCD research, and prototype screenshots
 ```
 

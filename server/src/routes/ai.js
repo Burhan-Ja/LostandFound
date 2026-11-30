@@ -29,30 +29,32 @@ function toSafeCandidate(doc) {
  * Defensively extracts a JSON array from Workers AI text output.
  */
 export function parseAiMatches(rawOutput, validIds) {
-  let text = '';
-  if (typeof rawOutput === 'string') {
-    text = rawOutput;
-  } else if (rawOutput && typeof rawOutput.response === 'string') {
-    text = rawOutput.response;
-  } else if (rawOutput && Array.isArray(rawOutput.response)) {
-    return rawOutput.response;
-  }
-
-  const stripped = text
-    .replace(/```json\s*/gi, '')
-    .replace(/```\s*/g, '')
-    .trim();
-
   let parsed = null;
-  try {
-    parsed = JSON.parse(stripped);
-  } catch {
-    const arrayMatch = stripped.match(/\[[\s\S]*\]/);
-    if (arrayMatch) {
-      try {
-        parsed = JSON.parse(arrayMatch[0]);
-      } catch {
-        parsed = null;
+  if (rawOutput && Array.isArray(rawOutput.response)) {
+    parsed = rawOutput.response;
+  } else {
+    let text = '';
+    if (typeof rawOutput === 'string') {
+      text = rawOutput;
+    } else if (rawOutput && typeof rawOutput.response === 'string') {
+      text = rawOutput.response;
+    }
+
+    const stripped = text
+      .replace(/```json\s*/gi, '')
+      .replace(/```\s*/g, '')
+      .trim();
+
+    try {
+      parsed = JSON.parse(stripped);
+    } catch {
+      const arrayMatch = stripped.match(/\[[\s\S]*\]/);
+      if (arrayMatch) {
+        try {
+          parsed = JSON.parse(arrayMatch[0]);
+        } catch {
+          parsed = null;
+        }
       }
     }
   }

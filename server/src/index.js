@@ -66,7 +66,8 @@ app.get('/api/health', async (c) => {
     await db.command({ ping: 1 });
     return c.json({ ok: true, database: 'connected' });
   } catch (err) {
-    return c.json({ ok: false, error: err.message || 'Database connection failed.' }, 500);
+    console.error('Health check failed:', err);
+    return c.json({ ok: false, error: 'Database connection failed.' }, 500);
   }
 });
 
@@ -81,7 +82,7 @@ app.notFound((c) => {
 
 app.onError((err, c) => {
   console.error('Unhandled API error:', err);
-  return c.json({ error: err?.message || 'Internal server error.' }, 500);
+  return c.json({ error: 'Internal server error.' }, 500);
 });
 
 export default app;

@@ -28,7 +28,7 @@ export function AuthProvider({ children }) {
           setStoredAuth(token, res.user);
         }
       } catch (err) {
-        if (active && err.status === 401) {
+        if (active && (err.status === 401 || err.status === 404)) {
           clearStoredAuth();
           setToken('');
           setUser(null);

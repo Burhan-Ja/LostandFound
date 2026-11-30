@@ -38,6 +38,8 @@ export function parseAiMatches(rawOutput, validIds) {
       text = rawOutput;
     } else if (rawOutput && typeof rawOutput.response === 'string') {
       text = rawOutput.response;
+    } else if (typeof rawOutput?.choices?.[0]?.message?.content === 'string') {
+      text = rawOutput.choices[0].message.content;
     }
 
     const stripped = text
@@ -154,7 +156,7 @@ ai.post('/match', requireAuth, async (c) => {
   });
 
   try {
-    const aiResponse = await c.env.AI.run('@cf/meta/llama-3.1-8b-instruct', {
+    const aiResponse = await c.env.AI.run('@cf/meta/llama-3.3-70b-instruct-fp8-fast', {
       messages: [
         { role: 'system', content: systemPrompt },
         { role: 'user', content: userPrompt },
@@ -179,7 +181,8 @@ ai.post('/match', requireAuth, async (c) => {
           ? `Found ${matches.length} potential ${oppositeType} match${matches.length === 1 ? '' : 'es'}.`
           : 'No confident matches found among recent reports.',
     });
-  } catch {
+  } catch (err) {
+    console.error('Workers AI matching error:', err);
     return c.json({
       matches: [],
       message: 'No confident matches could be generated right now. Please try again shortly.',

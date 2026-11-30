@@ -47,7 +47,7 @@ Lost & Found Citywide brings all lost and found reports into one searchable, mob
 - **Database:** MongoDB Atlas (free tier, `mongodb` Node driver)
 - **Backend:** Hono on Cloudflare Workers (`nodejs_compat`, `bcryptjs`, `hono/jwt`, `hono/cors`)
 - **Frontend:** React 18 + Vite + React Router (`react-router-dom`)
-- **AI:** Cloudflare Workers AI (`@cf/meta/llama-3.1-8b-instruct`)
+- **AI:** Cloudflare Workers AI (`@cf/meta/llama-3.3-70b-instruct-fp8-fast`)
 
 ---
 
@@ -57,7 +57,7 @@ On any item detail page, logged-in users can click **Find Possible Matches**:
 
 1. **Pre-filtering in MongoDB:** The Worker loads the target item and queries MongoDB for up to 10 recent `open` reports of the **opposite type** (`lost` ↔ `found`) in the **same category**. This keeps prompts small, fast, and focused.
 2. **Privacy Protection:** Private fields like `contact` and `ownerId` are stripped before sending item summaries to the AI model.
-3. **Structured Scoring:** The Worker calls `c.env.AI.run("@cf/meta/llama-3.1-8b-instruct", ...)` instructing it to compare title, color, brand, area, landmark, date, and description and return **only** a JSON array: `[{ id, score, reason }]`.
+3. **Structured Scoring:** The Worker calls `c.env.AI.run("@cf/meta/llama-3.3-70b-instruct-fp8-fast", ...)` instructing it to compare title, color, brand, area, landmark, date, and description and return **only** a JSON array: `[{ id, score, reason }]`.
 4. **Defensive Parsing:** Code fences or stray text are stripped before `JSON.parse`, candidate IDs are verified against the pre-filtered database results, and malformed or gibberish inputs gracefully return `"No confident matches found"` instead of crashing.
 
 ---
